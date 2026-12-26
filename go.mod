@@ -6,7 +6,7 @@ toolchain go1.27.5
 
 require (
 	github.com/gin-contrib/cors v1.7.12
-	github.com/gin-gonic/gin v1.12.0
+	github.com/gin-gonic/gin v1.13.0
 	github.com/logrusorgru/aurora v2.0.3+incompatible
 	github.com/onrik/logrus v0.11.0
 	github.com/pkg/errors v0.9.1
